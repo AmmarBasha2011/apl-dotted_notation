@@ -1,0 +1,20 @@
+{
+  "name": "dotted_notation",
+  "package": "dotted_notation",
+  "version": "1.0.0",
+  "title": "مكتبة dotted_notation — مكتبة dotted للغة APL للغة APL",
+  "description": "مكتبة dotted للغة APL. كلمات عربية للغة APL تلف حزمة dotted.",
+  "entry": "dotted_notation_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dotted_notation"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dotted_notation"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dotted_notation"
+}
