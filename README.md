@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة dotted_notation للغة APL
 
 مكتبة dotted للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `dotted`.
